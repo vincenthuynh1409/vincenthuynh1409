@@ -5,7 +5,7 @@ I’m currently exploring both **red** and **blue** teaming while building a str
 
 Outside of cybersecurity, you’ll usually find me **working out**, playing **piano**, solving a **Rubik’s Cube** in 12 seconds, playing **Minecraft bedwars**, or spending time with **friends** and **family**.
 
-🌐 **Portfolio Website:** https://vincenthuynh1409.vercel.app/ 
+🌐 **Portfolio Website:** https://vincenthuynh-portfolio.vercel.app/ 
 
 <!--
 OSCP+: ▰▰▰▰▰▰▰▱▱▱ 70%
